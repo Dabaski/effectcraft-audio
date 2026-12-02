@@ -1,0 +1,6 @@
+target/
+*.wasm
+_qa/
+__pycache__/
+.DS_Store
+Thumbs.db
